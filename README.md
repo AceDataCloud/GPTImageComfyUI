@@ -7,9 +7,7 @@ Use **GPT Image through Ace Data Cloud** directly in your ComfyUI workflow: subm
 
 ## Registry versions
 
-As of November 25, 2026, install **0.1.0** in ComfyUI Manager. The Registry lists this version as **Active**. Its generation and editing nodes each offer 15 model choices. [Registry version history](https://api.comfy.org/nodes/gpt-image/versions)
-
-The source in this repository is **0.1.3**. The Registry marks this version **Flagged** and its public record gives no reason. The publisher is following up on the review. [Version status](https://api.comfy.org/nodes/gpt-image/versions/0.1.3) · [Publisher follow-up](https://github.com/AceDataCloud/GPTImageComfyUI/issues/7)
+As of 2026-12-02, the Registry default **0.1.3** is Active. This source is **0.1.5** and bundles the GPT Image product icon. Check [GitHub Releases](https://github.com/AceDataCloud/GPTImageComfyUI/releases) for the corresponding author ZIP before installing it; an author ZIP is separate from Registry approval. [Registry version history](https://api.comfy.org/nodes/gpt-image/versions)
 
 ## Install
 
@@ -101,6 +99,6 @@ python -m unittest discover -s tests -v
 python -m py_compile __init__.py client.py api_contracts.py nodes.py
 ```
 
-`pyproject.toml` declares short Registry ID `gpt-image`, publisher `acedatacloud`, and a 400×400 proportional resize of the [canonical Ace logo](https://cdn.acedata.cloud/assets/logo.png).
+`pyproject.toml` declares short Registry ID `gpt-image`, publisher `acedatacloud`, and the [GPT Image product icon](assets/logo-400.png).
 
 In source version 0.1.3, task lookup nodes refresh the same task on every queued execution rather than reusing a cached pending result. Paid submissions retain stable caching when inputs are unchanged, so refreshing a query does not resubmit generation. Disable auto-queue/auto-run before importing or running these workflows, and explicitly submit once.

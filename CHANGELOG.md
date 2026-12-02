@@ -1,3 +1,10 @@
+# Changelog
+
+## 0.1.5 — 2026-12-02
+
+- Bundle the GPT Image product icon already used by the Registry card.
+- Distinguish the author ZIP from the existing Registry version.
+
 ## 0.1.3
 
 - Refresh generation/editing model choices to all 24 IDs in the current public contracts, with a reproducible local contract generator.
@@ -5,7 +12,6 @@
 - Keep URL-based editing, require one reference for DALL-E 2, and reject separate masks that require the multipart API. Static PNG/JPEG/WebP formats remain unchanged.
 - Verify all 48 model/operation default requests at the mocked HTTP boundary without paid calls.
 
-# Changelog
 
 ## 0.1.2 — 2026-10-19
 
