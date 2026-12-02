@@ -7,7 +7,7 @@ Use **GPT Image through Ace Data Cloud** directly in your ComfyUI workflow: subm
 
 ## Registry versions
 
-As of 2026-12-02, the Registry default **0.1.3** is Active. This source is **0.1.5** and bundles the GPT Image product icon. Check [GitHub Releases](https://github.com/AceDataCloud/GPTImageComfyUI/releases) for the corresponding author ZIP before installing it; an author ZIP is separate from Registry approval. [Registry version history](https://api.comfy.org/nodes/gpt-image/versions)
+As of 2026-12-02, the Registry default **0.1.3** is Active. This source is **0.1.6** and bundles the GPT Image product icon. Check [GitHub Releases](https://github.com/AceDataCloud/GPTImageComfyUI/releases) for the corresponding author ZIP before installing it; an author ZIP is separate from Registry approval. [Registry version history](https://api.comfy.org/nodes/gpt-image/versions)
 
 ## Install
 
