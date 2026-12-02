@@ -9,7 +9,7 @@
 
 ## Registry 版本
 
-截至 2026-12-02，Registry 默认 **0.1.3** 为 Active。本源码为 **0.1.5**，包含 GPT Image 产品图。安装前请在 [GitHub Releases](https://github.com/AceDataCloud/GPTImageComfyUI/releases) 核对对应作者 ZIP；作者发行与 Registry 审核分别记录。[Registry 版本列表](https://api.comfy.org/nodes/gpt-image/versions)
+截至 2026-12-02，Registry 默认 **0.1.3** 为 Active。本源码为 **0.1.6**，包含 GPT Image 产品图。安装前请在 [GitHub Releases](https://github.com/AceDataCloud/GPTImageComfyUI/releases) 核对对应作者 ZIP；作者发行与 Registry 审核分别记录。[Registry 版本列表](https://api.comfy.org/nodes/gpt-image/versions)
 
 包内使用 [GPT Image 产品图](../assets/logo-400.png)。
 
